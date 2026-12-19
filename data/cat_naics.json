@@ -1,0 +1,114 @@
+{
+ "category": "naics",
+ "spending_level": "transactions",
+ "limit": 12,
+ "page_metadata": {
+  "page": 1,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "id": null,
+   "code": "236220",
+   "name": "Commercial and Institutional Building Construction",
+   "amount": 30640933548.1,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "237990",
+   "name": "Other Heavy and Civil Engineering Construction",
+   "amount": 10301817797.76,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "237310",
+   "name": "Highway, Street, and Bridge Construction",
+   "amount": 1179911591.46,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "236210",
+   "name": "Industrial Building Construction",
+   "amount": 1176695585.53,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "237130",
+   "name": "Power and Communication Line and Related Structures Construction",
+   "amount": 1061496025.05,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": null,
+   "name": null,
+   "amount": 1057192611.19,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "238220",
+   "name": "Plumbing, Heating, and Air-Conditioning Contractors",
+   "amount": 1018207200.73,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "237110",
+   "name": "Water and Sewer Line and Related Structures Construction",
+   "amount": 973177483.48,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "238210",
+   "name": "Electrical Contractors and Other Wiring Installation Contractors",
+   "amount": 790363678.71,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "237120",
+   "name": "Oil and Gas Pipeline and Related Structures Construction",
+   "amount": 605142235.52,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "238990",
+   "name": "All Other Specialty Trade Contractors",
+   "amount": 545724998.87,
+   "total_outlays": null,
+   "year_retired": null
+  },
+  {
+   "id": null,
+   "code": "238160",
+   "name": "Roofing Contractors",
+   "amount": 450290166.34,
+   "total_outlays": null,
+   "year_retired": null
+  }
+ ],
+ "messages": [
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+  "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "category": "awarding_subagency",
+ "spending_level": "transactions",
+ "limit": 15,
+ "page_metadata": {
+  "page": 1,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "id": 1188,
+   "code": "USA",
+   "name": "Department of the Army",
+   "agency_id": 126,
+   "agency_abbreviation": "DOD",
+   "agency_name": "Department of Defense",
+   "agency_slug": "department-of-defense",
+   "subagency_slug": "department-of-the-army",
+   "amount": 14608588311.28,
+   "total_outlays": null
+  },
+  {
+   "id": 1174,
+   "code": "USN",
+   "name": "Department of the Navy",
+   "agency_id": 126,
+   "agency_abbreviation": "DOD",
+   "agency_name": "Department of Defense",
+   "agency_slug": "department-of-defense",
+   "subagency_slug": "department-of-the-navy",
+   "amount": 12840620302.31,
+   "total_outlays": null
+  },
+  {
+   "id": 778,
+   "code": "CBP",
+   "name": "U.S. Customs and Border Protection",
+   "agency_id": 63,
+   "agency_abbreviation": "DHS",
+   "agency_name": "Department of Homeland Security",
+   "agency_slug": "department-of-homeland-security",
+   "subagency_slug": "us-customs-and-border-protection",
+   "amount": 5274381907.06,
+   "total_outlays": null
+  },
+  {
+   "id": 1196,
+   "code": "USAF",
+   "name": "Department of the Air Force",
+   "agency_id": 126,
+   "agency_abbreviation": "DOD",
+   "agency_name": "Department of Defense",
+   "agency_slug": "department-of-defense",
+   "subagency_slug": "department-of-the-air-force",
+   "amount": 3822569977.31,
+   "total_outlays": null
+  },
+  {
+   "id": 561,
+   "code": "VA",
+   "name": "Department of Veterans Affairs",
+   "agency_id": 37,
+   "agency_abbreviation": "VA",
+   "agency_name": "Department of Veterans Affairs",
+   "agency_slug": "department-of-veterans-affairs",
+   "subagency_slug": "department-of-veterans-affairs",
+   "amount": 3551849651.75,
+   "total_outlays": null
+  },
+  {
+   "id": 636,
+   "code": "PBS",
+   "name": "Public Buildings Service",
+   "agency_id": 40,
+   "agency_abbreviation": "GSA",
+   "agency_name": "General Services Administration",
+   "agency_slug": "general-services-administration",
+   "subagency_slug": "public-buildings-service",
+   "amount": 1442570933.79,
+   "total_outlays": null
+  },
+  {
+   "id": 315,
+   "code": "DOS",
+   "name": "Department of State",
+   "agency_id": 21,
+   "agency_abbreviation": "DOS",
+   "agency_name": "Department of State",
+   "agency_slug": "department-of-state",
+   "subagency_slug": "department-of-state",
+   "amount": 1164841757.42,
+   "total_outlays": null
+  },
+  {
+   "id": 930,
+   "code": "DOE",
+   "name": "Department of Energy",
+   "agency_id": 78,
+   "agency_abbreviation": "DOE",
+   "agency_name": "Department of Energy",
+   "agency_slug": "department-of-energy",
+   "subagency_slug": "department-of-energy",
+   "amount": 1117876229.38,
+   "total_outlays": null
+  },
+  {
+   "id": 237,
+   "code": "NPS",
+   "name": "National Park Service",
+   "agency_id": 16,
+   "agency_abbreviation": "DOI",
+   "agency_name": "Department of the Interior",
+   "agency_slug": "department-of-the-interior",
+   "subagency_slug": "national-park-service",
+   "amount": 1042257384.76,
+   "total_outlays": null
+  },
+  {
+   "id": 228,
+   "code": "BOR",
+   "name": "Bureau of Reclamation",
+   "agency_id": 16,
+   "agency_abbreviation": "DOI",
+   "agency_name": "Department of the Interior",
+   "agency_slug": "department-of-the-interior",
+   "subagency_slug": "bureau-of-reclamation",
+   "amount": 838197562.41,
+   "total_outlays": null
+  },
+  {
+   "id": 772,
+   "code": "USCG",
+   "name": "U.S. Coast Guard",
+   "agency_id": 63,
+   "agency_abbreviation": "DHS",
+   "agency_name": "Department of Homeland Security",
+   "agency_slug": "department-of-homeland-security",
+   "subagency_slug": "us-coast-guard",
+   "amount": 697239865.64,
+   "total_outlays": null
+  },
+  {
+   "id": 753,
+   "code": "FHWA",
+   "name": "Federal Highway Administration",
+   "agency_id": 62,
+   "agency_abbreviation": "DOT",
+   "agency_name": "Department of Transportation",
+   "agency_slug": "department-of-transportation",
+   "subagency_slug": "federal-highway-administration",
+   "amount": 667016805.93,
+   "total_outlays": null
+  },
+  {
+   "id": 751,
+   "code": "FAA",
+   "name": "Federal Aviation Administration",
+   "agency_id": 62,
+   "agency_abbreviation": "DOT",
+   "agency_name": "Department of Transportation",
+   "agency_slug": "department-of-transportation",
+   "subagency_slug": "federal-aviation-administration",
+   "amount": 627376833.05,
+   "total_outlays": null
+  },
+  {
+   "id": 862,
+   "code": "NASA",
+   "name": "National Aeronautics and Space Administration",
+   "agency_id": 72,
+   "agency_abbreviation": "NASA",
+   "agency_name": "National Aeronautics and Space Administration",
+   "agency_slug": "national-aeronautics-and-space-administration",
+   "subagency_slug": "national-aeronautics-and-space-administration",
+   "amount": 465848259.86,
+   "total_outlays": null
+  },
+  {
+   "id": 830,
+   "code": "NIH",
+   "name": "National Institutes of Health",
+   "agency_id": 68,
+   "agency_abbreviation": "HHS",
+   "agency_name": "Department of Health and Human Services",
+   "agency_slug": "department-of-health-and-human-services",
+   "subagency_slug": "national-institutes-of-health",
+   "amount": 447185468.1,
+   "total_outlays": null
+  }
+ ],
+ "messages": [
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+  "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+ ]
+}

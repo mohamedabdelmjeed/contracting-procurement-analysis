@@ -1,0 +1,102 @@
+{
+ "category": "psc",
+ "spending_level": "transactions",
+ "limit": 12,
+ "page_metadata": {
+  "page": 1,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "id": null,
+   "code": "Y1PZ",
+   "name": "CONSTRUCTION OF OTHER NON-BUILDING FACILITIES",
+   "amount": 6860334855.62,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Y1JZ",
+   "name": "CONSTRUCTION OF MISCELLANEOUS BUILDINGS",
+   "amount": 4363008744.52,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Z2JZ",
+   "name": "REPAIR OR ALTERATION OF MISCELLANEOUS BUILDINGS",
+   "amount": 2849194797.86,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Y1ED",
+   "name": "CONSTRUCTION OF SHIP CONSTRUCTION AND REPAIR FACILITIES",
+   "amount": 1867296183.91,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Z2AA",
+   "name": "REPAIR OR ALTERATION OF OFFICE BUILDINGS",
+   "amount": 1429041975.35,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Y1AZ",
+   "name": "CONSTRUCTION OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+   "amount": 1338739247.25,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Z2PZ",
+   "name": "REPAIR OR ALTERATION OF OTHER NON-BUILDING FACILITIES",
+   "amount": 1213044919.76,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Y1DA",
+   "name": "CONSTRUCTION OF HOSPITALS AND INFIRMARIES",
+   "amount": 1205902111.13,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Y1AA",
+   "name": "CONSTRUCTION OF OFFICE BUILDINGS",
+   "amount": 1136133119.23,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Y1BZ",
+   "name": "CONSTRUCTION OF OTHER AIRFIELD STRUCTURES",
+   "amount": 1081155392.35,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Z2DA",
+   "name": "REPAIR OR ALTERATION OF HOSPITALS AND INFIRMARIES",
+   "amount": 1063335985.01,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "Y181",
+   "name": "CONSTRUCT/R&D - GOCO FACILITIES",
+   "amount": 1057192611.19,
+   "total_outlays": null
+  }
+ ],
+ "messages": [
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+  "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+ ]
+}

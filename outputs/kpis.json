@@ -1,0 +1,19 @@
+{
+  "fy2025_obligations": 51120599368.71,
+  "fy2025_awards": 53653,
+  "fy2016_obligations": 28657182069.5,
+  "growth_since_2016": 0.7838669288812574,
+  "cagr": 0.06642216132567147,
+  "dod_share": 0.6151463485953947,
+  "top_agency": "Department of Defense",
+  "top10_recipient_share": 0.2072580880416106,
+  "top_recipient": "BCCG A JOINT VENTURE",
+  "top_recipient_value": 3127100299.0,
+  "mega_award_share": 0.2223022010726508,
+  "mega_award_count": 114,
+  "small_award_share_count": 0.36521722923228894,
+  "top_state": "Washington",
+  "top_state_obligations": 25020700742.34,
+  "top_naics": "Commercial and Institutional Building Construction",
+  "top_naics_share": 0.5993852561684706
+}

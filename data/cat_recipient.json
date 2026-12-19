@@ -1,0 +1,178 @@
+{
+ "category": "recipient",
+ "spending_level": "transactions",
+ "limit": 20,
+ "page_metadata": {
+  "page": 1,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "amount": 3127100299.0,
+   "recipient_id": "6a7d8bd5-7ff0-a23d-26fe-cef66843cff8-C",
+   "name": "BCCG A JOINT VENTURE",
+   "code": null,
+   "uei": "VNQTYNAV9C25",
+   "total_outlays": null
+  },
+  {
+   "amount": 1467673186.15,
+   "recipient_id": "15879ec6-1b21-46be-308d-e9dc98e307c2-C",
+   "name": "DRAGADOS/HAWAIIAN DREDGING/ORION JV",
+   "code": "118231593",
+   "uei": "E8AXVANBZBD4",
+   "total_outlays": null
+  },
+  {
+   "amount": 1057192611.19,
+   "recipient_id": "b6a8698b-7697-5e4e-ef6c-df5f47158506-C",
+   "name": "BECHTEL NATIONAL, INC.",
+   "code": "089176176",
+   "uei": "HGF7H89MA3D9",
+   "total_outlays": null
+  },
+  {
+   "amount": 928459404.0,
+   "recipient_id": "fa0b2d2c-6660-adbe-e0ea-4035b15e4cbd-C",
+   "name": "FISHER SAND & GRAVEL CO",
+   "code": "100832570",
+   "uei": "XAVBDA4D13N7",
+   "total_outlays": null
+  },
+  {
+   "amount": 917162051.47,
+   "recipient_id": "f9896eaa-17af-6d01-f48f-cda50097f023-C",
+   "name": "BL HARBERT INTERNATIONAL LLC",
+   "code": "119778806",
+   "uei": "XXNJCWMAKNH8",
+   "total_outlays": null
+  },
+  {
+   "amount": 778434100.0,
+   "recipient_id": "eadbdb24-6a7b-473a-36b6-9e4d711f8825-C",
+   "name": "BARNARD SPENCER JOINT VENTURE",
+   "code": null,
+   "uei": "US79M57E8DT9",
+   "total_outlays": null
+  },
+  {
+   "amount": 610253113.46,
+   "recipient_id": "71cf1e91-51f2-f450-1fe3-3576b19bb828-C",
+   "name": "WHITING-TURNER CONTRACTING COMPANY, THE",
+   "code": "006950604",
+   "uei": "VEP4UN7LDMK5",
+   "total_outlays": null
+  },
+  {
+   "amount": 601109807.92,
+   "recipient_id": "cfa69dd8-4b23-ff60-720d-4b32d819868b-C",
+   "name": "RQ CONSTRUCTION, LLC",
+   "code": "966254349",
+   "uei": "NE61LN4FM1A5",
+   "total_outlays": null
+  },
+  {
+   "amount": 579073009.78,
+   "recipient_id": "4d01f74e-0754-4ea6-afd4-cc7ba15e16b5-C",
+   "name": "TPC-NAN A JOINT VENTURE",
+   "code": "118206001",
+   "uei": "PKLXKHZPXKJ8",
+   "total_outlays": null
+  },
+  {
+   "amount": 528700101.73,
+   "recipient_id": "59a43f23-38e4-9f4d-cf6c-43d185e9419e-C",
+   "name": "NAN INC",
+   "code": "621610278",
+   "uei": "J1P1SQSCUYK6",
+   "total_outlays": null
+  },
+  {
+   "amount": 492314229.45,
+   "recipient_id": "8470bfbc-50af-251d-d192-3059c5b82618-C",
+   "name": "CLARK CONSTRUCTION GROUP LLC",
+   "code": "066767021",
+   "uei": "QQBXQR679KM9",
+   "total_outlays": null
+  },
+  {
+   "amount": 475351662.02,
+   "recipient_id": "bcc6c5bc-1af8-dd8c-f661-b7e35ae139bd-C",
+   "name": "HARPER CONSTRUCTION COMPANY, INC.",
+   "code": "147403638",
+   "uei": "GMJPZCJDUG24",
+   "total_outlays": null
+  },
+  {
+   "amount": 457810057.57,
+   "recipient_id": "29ccca1f-a79d-ba9c-0abd-5c3261dbdee3-C",
+   "name": "CORE TECH-HDCC-KAJIMA LLC",
+   "code": "855021421",
+   "uei": "H3PJV2J2DAA2",
+   "total_outlays": null
+  },
+  {
+   "amount": 441833145.7,
+   "recipient_id": "a4499a6f-2139-8774-afa2-247720ff681c-C",
+   "name": "BRASFIELD & GORRIE LLC",
+   "code": "005074302",
+   "uei": "TWVGJRMK6Z78",
+   "total_outlays": null
+  },
+  {
+   "amount": 420047406.06,
+   "recipient_id": "b80d73f9-1a5c-4053-0b9f-d4d0b5321a96-C",
+   "name": "KIEWIT INFRASTRUCTURE WEST CO.",
+   "code": "144980075",
+   "uei": "YSNNL4FGAQ53",
+   "total_outlays": null
+  },
+  {
+   "amount": 403944000.0,
+   "recipient_id": "ab5be562-fbf8-7520-bd79-3ec050c5b39d-C",
+   "name": "KIEWIT US CONTRACTORS CO",
+   "code": "117542918",
+   "uei": "L84WJXJKLLK8",
+   "total_outlays": null
+  },
+  {
+   "amount": 376674941.0,
+   "recipient_id": "2ba8f2b3-d34a-f139-cbc0-e9c7fdb38f38-C",
+   "name": "381 CONSTRUCTORS",
+   "code": "117684004",
+   "uei": "P4LGE35HG4B5",
+   "total_outlays": null
+  },
+  {
+   "amount": 357400896.22,
+   "recipient_id": "dce65e37-4d31-b857-7318-55ab31c49bcf-C",
+   "name": "J.E. DUNN CONSTRUCTION COMPANY",
+   "code": "008906844",
+   "uei": "Y9FCAN97NHC9",
+   "total_outlays": null
+  },
+  {
+   "amount": 336601888.8,
+   "recipient_id": "a8ce365d-613d-3362-4d1d-16a5186a9d24-C",
+   "name": "GREAT LAKES DREDGE & DOCK CO, LLC",
+   "code": "006930358",
+   "uei": "M9LFLA6K8HE4",
+   "total_outlays": null
+  },
+  {
+   "amount": 323306334.56,
+   "recipient_id": "05ed5d46-f203-4dc6-623a-3f47ed6933dd-C",
+   "name": "WALSH FEDERAL LLC",
+   "code": "078408977",
+   "uei": "DMFWBVTL9324",
+   "total_outlays": null
+  }
+ ],
+ "messages": [
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+  "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+ ]
+}
