@@ -15,6 +15,8 @@ runs 1 October 2024 to 30 September 2025.
 This is an analysis of public data. It is not the contract book of any employer,
 and the figures describe the public dataset, not any company's results.
 
+![Construction contracting dashboard](dashboard/contracting_dashboard.png)
+
 ## The questions
 
 1. How has federal construction spending moved over ten years?
